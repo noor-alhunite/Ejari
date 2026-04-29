@@ -1,5 +1,3 @@
-
-
 Ejari (إيجاري)
 
 Ejari is a comprehensive real-world property management and rental platform specifically designed for the Jordanian market. It streamlines the entire rental lifecycle, from property discovery to digital contract management and landlord-tenant relationship tracking.
